@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+}
+
+.accordion {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+
+    overflow: hidden;
+
+    
+}
+
+.accordion-header {
+    padding: 30px;
+    text-align: center;
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+}
+
+.accordion-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.accordion-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.accordion-item:last-child {
+    border-bottom: none;
+}
+
+.accordion-question {
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.accordion-question:hover {
+    background-color: #f8f9fa;
+}
+
+.accordion-question span:first-child {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #2c3e50;
+    flex: 1;
+}
+
+.accordion-icon {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #6c757d;
+    transition: all 0.3s ease;
+    margin-left: 15px;
+}
+
+.accordion-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+}
+
+.accordion-answer p {
+    padding: 0 30px;
+    color: #495057;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.accordion-item.active .accordion-question {
+    background-color: #0f8feb;
+}
+
+.accordion-item.active .accordion-icon {
+    transform: rotate(45deg);
+    color: #f32121;
+}
+
+.accordion-item.active .accordion-answer {
+    max-height: 500px;
+    padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .accordion-header {
+        padding: 20px;
+    }
+    
+    .accordion-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .accordion-question {
+        padding: 15px 20px;
+    }
+    
+    .accordion-question span:first-child {
+        font-size: 1rem;
+    }
+    
+    .accordion-answer p {
+        padding: 0 20px;
+    }
+}
